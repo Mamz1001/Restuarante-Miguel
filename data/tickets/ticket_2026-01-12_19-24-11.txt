@@ -1,0 +1,6 @@
+===== TICKET =====
+Usuario: admin
+
+asdad x1 = $1231
+
+TOTAL: $1231

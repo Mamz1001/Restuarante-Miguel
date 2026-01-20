@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "nombre": "Hamburguesa",
+        "precio": 80,
+        "categoria": "Comida"
+    },
+    {
+        "id": 2,
+        "nombre": "Pizza",
+        "precio": 120,
+        "categoria": "Comida"
+    },
+    {
+        "id": 3,
+        "nombre": "Hot Dog",
+        "precio": 50,
+        "categoria": "Comida"
+    },
+    {
+        "id": 4,
+        "nombre": "Tacos",
+        "precio": 70,
+        "categoria": "Comida"
+    },
+    {
+        "id": 5,
+        "nombre": "Sandwich",
+        "precio": 55,
+        "categoria": "Comida"
+    },
+    {
+        "id": 6,
+        "nombre": "Papas",
+        "precio": 40,
+        "categoria": "Entrada"
+    },
+    {
+        "id": 7,
+        "nombre": "Ensalada",
+        "precio": 60,
+        "categoria": "Entrada"
+    },
+    {
+        "id": 8,
+        "nombre": "Helado",
+        "precio": 35,
+        "categoria": "Postre"
+    },
+    {
+        "id": 9,
+        "nombre": "Refresco",
+        "precio": 25,
+        "categoria": "Bebida"
+    },
+    {
+        "id": 10,
+        "nombre": "Caf\u00e9",
+        "precio": 30,
+        "categoria": "Bebida"
+    },
+    {
+        "id": 12,
+        "nombre": "Tamal",
+        "precio": 50,
+        "categoria": "Comida"
+    },
+    {
+        "id": 13,
+        "nombre": "Enchiladas",
+        "precio": 120,
+        "categoria": "Comida"
+    }
+]
